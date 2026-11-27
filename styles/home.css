@@ -1,0 +1,32 @@
+main{
+    display: grid;
+    width: 100%;
+    justify-content: center;
+    gap: 2rem;
+    padding:1rem 0 3rem 0;
+}
+main a{
+    display: contents;
+    text-decoration: none;
+    color: inherit;
+}
+main section{
+    display: flex;
+    width: 60vw;
+    height: clamp(5rem, 30vh, 20rem);
+    justify-content: center;
+    align-items: center;
+    border-radius: 1rem 20% 1rem 1rem;
+    background: var(--pads);
+    color: var(--pFont);
+}
+/* .pads{
+    transform: rotateZ(30deg) scale(0.5);
+    opacity: 0;
+}
+.show{
+   opacity: 1;
+   border-left: 0.5rem solid #000a36;
+   transform:rotateZ(0);
+   transform: scale(1);
+} */

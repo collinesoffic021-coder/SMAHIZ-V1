@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0,interactive-widget=overlays-content">
+    <title>Sign In — Smahiz</title>
+    <link rel="stylesheet" href="../../styles/main.css">
+    <link rel="stylesheet" href="../../styles/auth.css">
+</head>
+<body>
+    <div class="authCard">
+        <h1>Welcome back</h1>
+        <div class="sub">Trial access — Smahiz v3.1 preview</div>
+
+        <div class="authTabs">
+            <button type="button" id="tabParent" class="active">Parent</button>
+            <button type="button" id="tabTeacher">Teacher</button>
+            <button type="button" id="tabAdmin">Admin</button>
+            <button type="button" id="tabClaim">Get My Code</button>
+        </div>
+
+        <form class="authForm active" id="formParent">
+            <div>
+                <label for="parentStudentId">Student ID</label>
+                <input type="text" id="parentStudentId" placeholder="e.g. student_demo1" autocomplete="off" required>
+            </div>
+            <div>
+                <label for="parentCode">Parent Code</label>
+                <input type="text" id="parentCode" placeholder="e.g. PAR-8841" autocomplete="off" required>
+            </div>
+            <div class="authError" id="parentError"></div>
+            <button type="submit">Sign In as Parent</button>
+        </form>
+
+        <form class="authForm" id="formTeacher">
+            <div>
+                <label for="teacherCode">Teacher Code</label>
+                <input type="text" id="teacherCode" placeholder="e.g. SMA10001" autocomplete="off" required>
+            </div>
+            <div class="authError" id="teacherError"></div>
+            <button type="submit">Sign In as Teacher</button>
+        </form>
+
+        <form class="authForm" id="formAdmin">
+            <div>
+                <label for="adminPassword">Admin Password</label>
+                <input type="password" id="adminPassword" placeholder="••••••••" autocomplete="off" required>
+            </div>
+            <div class="authError" id="adminError"></div>
+            <button type="submit">Sign In as Admin</button>
+        </form>
+
+        <div class="authForm" id="formClaim">
+            <div class="authTabs" style="margin-bottom:0.4rem;">
+                <button type="button" id="claimKindStaff" class="active">New Staff</button>
+                <button type="button" id="claimKindParent">New Parent</button>
+            </div>
+
+            <form id="claimStaffForm">
+                <div>
+                    <label for="claimStaffEmail">Email (given by admin)</label>
+                    <input type="email" id="claimStaffEmail" autocomplete="off" required>
+                </div>
+                <div>
+                    <label for="claimStaffPhone">Phone Number (given by admin)</label>
+                    <input type="tel" id="claimStaffPhone" autocomplete="off" required>
+                </div>
+                <div class="authError" id="claimStaffError"></div>
+                <button type="submit">Retrieve My Code</button>
+            </form>
+
+            <form id="claimParentForm" style="display:none;">
+                <div>
+                    <label for="claimParentStu">Student Confirmation Code (STU#####)</label>
+                    <input type="text" id="claimParentStu" placeholder="e.g. STU10234" autocomplete="off" required>
+                </div>
+                <div>
+                    <label for="claimParentPhone">Your Phone Number</label>
+                    <input type="tel" id="claimParentPhone" autocomplete="off" required>
+                </div>
+                <div class="authError" id="claimParentError"></div>
+                <button type="submit">Retrieve My Code</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="../../scripts/auth/core-auth.js"></script>
+    <script src="../../scripts/auth/auth.js"></script>
+</body>
+</html>

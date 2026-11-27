@@ -1,0 +1,124 @@
+main{
+    display: block;
+    width: 100%;
+    padding: 1rem 0 5rem 0;
+}
+.classHeaderInfo{
+    background: var(--pads);
+    color: var(--pFont);
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.2rem;
+    margin: 0 auto 1.2rem auto;
+    width: 90vw;
+    max-width: 40rem;
+    border-radius: 1rem;
+}
+.classHeaderInfo img{
+    width: 4rem;
+    height: 4rem;
+    border-radius: 50%;
+    object-fit: cover;
+    background: rgba(255,255,255,0.2);
+    border: 2px solid rgba(255,255,255,0.4);
+    flex-shrink: 0;
+}
+.classHeaderInfo .chName{
+    font-size: 1.2rem;
+    font-weight: 900;
+}
+.classHeaderInfo .chMeta{
+    font-size: 0.8rem;
+    opacity: 0.85;
+}
+.sheetControls{
+    width: 90vw;
+    max-width: 40rem;
+    margin: 0 auto 0.6rem auto;
+    display: flex;
+    gap: 0.5rem;
+}
+.sheetControls button{
+    flex: 1;
+    padding: 0.5rem;
+    border: none;
+    border-radius: 0.5rem;
+    background: rgba(255,255,255,0.1);
+    color: var(--mFont);
+    font-weight: 700;
+    font-size: 0.8rem;
+}
+.sheetControls button.active{
+    background: #FF4500;
+    color: #fff;
+}
+.excel-window{
+    width: 90vw;
+    max-width: 40rem;
+    margin: 0 auto;
+    background: #fff;
+    border: 1px solid #d9d9d9;
+    border-radius: 0.6rem;
+    overflow: hidden;
+}
+.excel-ribbon{
+    background: #f3f3f3;
+    padding: 0.5rem 0.9rem;
+    font-size: 0.8rem;
+    color: #444;
+    font-weight: 700;
+    border-bottom: 1px solid #d9d9d9;
+}
+.excel-table{
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.85rem;
+}
+.excel-table th{
+    background: #f3f3f3;
+    color: #333;
+    font-weight: 700;
+    padding: 0.5rem 0.7rem;
+    border: 1px solid #d9d9d9;
+    text-align: left;
+}
+.excel-table td{
+    padding: 0.5rem 0.7rem;
+    color: #000;
+    border: 1px solid #e1e1e1;
+}
+.excel-num-cell{
+    font-family: Consolas, monospace;
+    text-align: right;
+    padding-right: 1rem;
+}
+.excel-table tbody tr.studentRow{ cursor: pointer; }
+.excel-table tbody tr.studentRow:hover{ background: #ededed; }
+.subjectGridRow td{
+    background: #fafafa;
+    padding: 0.7rem;
+}
+.subjectGrid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(4.5rem, 1fr));
+    gap: 0.4rem;
+}
+.subjectGrid .sgCell{
+    background: #fff;
+    border: 1px solid #e1e1e1;
+    border-radius: 0.4rem;
+    padding: 0.4rem;
+    text-align: center;
+}
+.subjectGrid .sgSubj{
+    font-size: 0.65rem;
+    color: #777;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+.subjectGrid .sgScore{
+    font-family: Consolas, monospace;
+    font-weight: 700;
+    color: #107c41;
+}

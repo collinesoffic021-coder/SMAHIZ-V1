@@ -1,0 +1,112 @@
+body{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.authCard{
+    width: min(85vw, 26rem);
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 2rem 1.5rem;
+    border-radius: 1rem;
+    background: var(--pads);
+    color: var(--pFont);
+}
+.authCard h1{
+    font-size: 1.4rem;
+    text-align: center;
+}
+.authCard .sub{
+    font-size: 0.85rem;
+    text-align: center;
+    opacity: 0.8;
+    margin-top: -0.6rem;
+}
+.authCard label{
+    font-size: 0.8rem;
+    opacity: 0.85;
+}
+.authCard input{
+    width: 100%;
+    padding: 0.6rem 0.8rem;
+    border-radius: 0.6rem;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+    font-weight: inherit;
+    background: rgba(0,0,0,0.25);
+    color: #fff;
+}
+.authCard input::placeholder{
+    color: rgba(255,255,255,0.5);
+}
+.authCard button{
+    margin-top: 0.5rem;
+    padding: 0.7rem;
+    border: none;
+    border-radius: 0.6rem;
+    background: #FF4500;
+    color: #fff;
+    font-weight: 900;
+    font-size: 1rem;
+}
+.authCard .switchLink{
+    text-align: center;
+    font-size: 0.85rem;
+    text-decoration: underline;
+    opacity: 0.85;
+}
+.authError{
+    font-size: 0.8rem;
+    color: #ffb3b3;
+    text-align: center;
+    min-height: 1rem;
+}
+.authTabs{
+    display: flex;
+    border-radius: 0.6rem;
+    overflow: hidden;
+    background: rgba(0,0,0,0.25);
+}
+.authTabs button{
+    flex: 1;
+    margin: 0;
+    padding: 0.5rem;
+    border: none;
+    background: transparent;
+    color: rgba(255,255,255,0.6);
+    font-weight: 700;
+    font-size: 0.85rem;
+    border-radius: 0;
+}
+.authTabs button.active{
+    background: #FF4500;
+    color: #fff;
+}
+.authForm{
+    display: none;
+    flex-direction: column;
+    gap: 0.9rem;
+}
+.authForm.active{
+    display: flex;
+}
+#claimStaffForm, #claimParentForm{
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+}
+.authCard input.shake{
+    animation: shakeX 0.4s;
+    border: 1px solid #ff6b6b;
+}
+@keyframes shakeX{
+    0%,100%{ transform: translateX(0); }
+    25%{ transform: translateX(-6px); }
+    75%{ transform: translateX(6px); }
+}
+.authCard button:disabled{
+    opacity: 0.5;
+}

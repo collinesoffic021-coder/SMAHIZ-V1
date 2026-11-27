@@ -1,0 +1,126 @@
+main{
+    display: grid;
+    width: 100%;
+    justify-content: center;
+    gap: 1.2rem;
+    padding: 1rem 0 5rem 0;
+}
+.roleTag{
+    text-align: center;
+    font-size: 0.8rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    opacity: 0.7;
+    margin-top: 0.5rem;
+}
+main .tileGrid{
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    width: 80vw;
+}
+main .tile{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 0.4rem;
+    min-height: 6rem;
+    padding: 1rem;
+    border-radius: 1rem;
+    background: var(--pads);
+    color: var(--pFont);
+}
+main .tile .tTitle{
+    font-size: 1rem;
+    font-weight: 900;
+}
+main .tile .tDesc{
+    font-size: 0.75rem;
+    opacity: 0.8;
+}
+main .tile.locked{
+    opacity: 0.45;
+    filter: grayscale(0.6);
+}
+main .panel{
+    width: 80vw;
+    padding: 1rem 1.2rem;
+    border-radius: 1rem;
+    background: var(--pads);
+    color: var(--pFont);
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+main .panel h3{
+    font-size: 1rem;
+}
+main .panel input, main .panel select{
+    padding: 0.5rem 0.7rem;
+    border-radius: 0.5rem;
+    border: none;
+    outline: none;
+    background: rgba(0,0,0,0.25);
+    color: #fff;
+    font-weight: inherit;
+}
+main .panel button{
+    padding: 0.5rem;
+    border: none;
+    border-radius: 0.5rem;
+    background: #FF4500;
+    color: #fff;
+    font-weight: 900;
+}
+main .codeRow{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.85rem;
+    background: rgba(0,0,0,0.2);
+    padding: 0.4rem 0.7rem;
+    border-radius: 0.5rem;
+}
+main .codeRow .status.active{ color: #8fffb0; }
+main .codeRow .status.disabled{ color: #ff9a9a; }
+main .panel .rosterRow{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.6rem;
+    background: rgba(0,0,0,0.2);
+    padding: 0.5rem 0.7rem;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    font-size: 0.85rem;
+}
+main .panel .rosterRow .rName{ font-weight: 900; }
+main .panel .rosterRow .rStatus.active{ color: #8fffb0; }
+main .panel .rosterRow .rStatus.suspended{ color: #ff9a9a; }
+main .panel .yearBlock{
+    background: rgba(0,0,0,0.2);
+    border-radius: 0.6rem;
+    padding: 0.6rem 0.8rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+main .panel .subjRow{
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8rem;
+}
+.logoutBtn{
+    position: absolute;
+    top: 22%;
+    left: 0.7rem;
+    z-index: 5;
+    background: rgba(0,0,0,0.3);
+    color: #fff;
+    border: none;
+    border-radius: 0.5rem;
+    padding: 0.35rem 0.7rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+}

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0,interactive-widget=overlays-content">
+    <title>Teacher — Smahiz</title>
+    <link rel="stylesheet" href="../../styles/main.css">
+    <link rel="stylesheet" href="../../styles/admin.css">
+</head>
+<body data-root="../../">
+    <header>
+        <section class="top">
+            <div>ST.MARY'S HIGH SCHOOL</div>
+            <div class="profile"></div>
+            <button class="logoutBtn" id="logoutBtn">Log out</button>
+        </section>
+    </header>
+
+    <div class="roleTag">Teacher — Class <span id="classLabel"></span></div>
+
+    <main>
+        <div class="panel">
+            <h3>My Class Roster</h3>
+            <div id="rosterList"></div>
+        </div>
+
+        <div class="panel" id="addStudentPanel">
+            <h3>Add Student</h3>
+            <input type="text" id="newStudentName" placeholder="Full name">
+            <select id="newStudentStatus">
+                <option value="active">Active</option>
+                <option value="suspended">Suspended</option>
+            </select>
+            <button id="addStudentBtn">Add to class</button>
+        </div>
+
+        <div class="panel" id="editorPanel" style="display:none;">
+            <h3>Edit: <span id="editorName"></span></h3>
+            <label style="font-size:0.75rem;opacity:0.8;">Name</label>
+            <input type="text" id="editName">
+            <label style="font-size:0.75rem;opacity:0.8;">Status</label>
+            <select id="editStatus">
+                <option value="active">Active</option>
+                <option value="suspended">Suspended</option>
+            </select>
+
+            <h3 style="margin-top:0.6rem;">Academic Records</h3>
+            <div id="academicEditor"></div>
+            <button id="addYearBtn">+ Add Year</button>
+
+            <button id="saveStudentBtn" style="margin-top:0.6rem;">Save Changes</button>
+            <button id="deleteStudentBtn" style="background:#c0392b;">Remove Student</button>
+        </div>
+    </main>
+
+    <footer>
+        <section>
+            <div class="svg">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            </div>
+            <div class="svg msg">
+                <div class="msgNot">0</div>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+        </section>
+    </footer>
+
+    <script src="../../scripts/auth/core-auth.js"></script>
+    <script src="../../scripts/admin/teacher-adm.js"></script>
+    <script src="../../scripts/pub/script.js"></script>
+</body>
+</html>

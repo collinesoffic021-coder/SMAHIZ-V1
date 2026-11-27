@@ -1,0 +1,20 @@
+{
+  "name": "smahiz-backend",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Express backend for Smahiz — replaces the client-only auth/data prototype over time.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "pdfkit": "^0.15.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}

@@ -1,0 +1,113 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: arial;
+    /* transition:all 0.7s; */
+}
+:root{
+    --main: #c9dbdb;
+    --mainL: #193394af;
+    --pads: #1058bc;
+    --pFont: #bfd5ff;
+    --mFont: #040731;
+}
+body{
+    background: var(--main);
+    color: var(--mFont);
+    font-size: 1.2rem;
+    font-weight: 900;
+}
+header,footer{
+    background: var(--mainL);
+    color: var(--pFont);
+    padding: 0.5em 0;
+    z-index: 99;
+    backdrop-filter: blur(3rem) saturate(30%);
+}
+header{
+    display: grid;
+    gap: 0.5rem;
+    position: sticky;
+    top: 0;
+}
+header section{
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+}
+header .top{
+    justify-content: center;
+    position:relative;
+}
+.profile{
+    width: 3rem;
+    height: 3rem;
+    position:absolute;
+    top: 20%;
+    right: 0.5rem;
+    border-radius: 50%;
+    background: gray;
+}
+header .bottom{
+   justify-content: center;
+}
+header input{
+    outline: none;
+    z-index:100;
+    color: cyan;
+    border: none;
+    font-weight: inherit;
+    padding: 0.2rem 0.6rem;
+    font-size: 1.2rem;
+    background: rgba(25,25,25,0.5);
+    border-radius: 1em;
+    width: 40%;
+    transition: 0.4s;
+}
+header input:hover{
+    width: 80%;
+    background: rgba(25,25,25,1);
+    color: inherit;
+}
+footer{
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+footer section{
+    display: flex;
+    justify-content: space-around;
+}
+footer .svg{
+    width: 1.5rem;
+    height: 1.5rem;
+}
+footer .ai{
+    position: absolute;
+    top: -60%;
+    background: var(--main);
+    border-radius: 50%;
+    border: 3px solid var(--main);
+    width: 3rem;
+    height: 3rem;
+    right: 45%;
+    z-index: 99;
+}
+.msg{
+    position: relative;
+}
+.msgNot{
+    position: absolute;
+    width: 10px /*clamp(8px 10px 20px)*/;
+    height: 10px /*clamp(8px 10px 20px)*/;
+    border-radius: 50%;
+    background: red;
+    top: -20%;
+    right: -20%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 5px /*clamp(3px 5px 20px)*/;
+}

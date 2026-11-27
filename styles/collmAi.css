@@ -1,0 +1,60 @@
+footer{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+}
+footer input{
+    outline: none;
+    background: none;
+    border-radius: 1rem;
+    border: none;
+    display: flex;
+    color: inherit;
+    font-weight: inherit;
+    padding: 0.5rem 1rem;
+}
+footer div{
+    display: flex;
+    justify-content: center;
+    width: 70%;
+    align-items: center;
+    background: rgba(0,0,0,0.5);
+    border-radius: 1rem;
+}
+.send{
+    width: 1.2rem;
+    height: 1.2rem;
+    color: #FF4500;
+    background: none;
+}
+/* Chat log + message bubbles */
+main{
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    padding: 1rem 1rem 6rem 1rem;
+    min-height: 70vh;
+}
+.chatBubble{
+    max-width: 75%;
+    padding: 0.6rem 0.9rem;
+    border-radius: 1rem;
+    font-size: 0.95rem;
+    line-height: 1.4;
+}
+.chatBubble.user{
+    align-self: flex-end;
+    background: var(--pads);
+    color: var(--pFont);
+    border-radius: 1rem 1rem 0.2rem 1rem;
+}
+.chatBubble.ai-msg{
+    align-self: flex-start;
+    background: rgba(0,0,0,0.06);
+    color: var(--mFont);
+    border-radius: 1rem 1rem 1rem 0.2rem;
+}
+.chatBubble.typing{
+    font-style: italic;
+    opacity: 0.6;
+}
